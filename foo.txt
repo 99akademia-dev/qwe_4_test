@@ -1,5 +1,0 @@
-<<<<<<< HEAD
-hello
-hello
-=======
->>>>>>> parent of 72e6684 (write new text)
